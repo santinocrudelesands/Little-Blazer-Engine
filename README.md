@@ -1,6 +1,6 @@
 # Little Blazer Engine
 
-This Purdue MFET 1603 final project documented the progressive CAD design and assembly of a small internal-combustion engine. The project developed individual components, weekly sub-assemblies, and a fully constrained top-level assembly (TLA) in Siemens NX, using the provided Technical Data Packages (TDPs) and Teamcenter product-data-management workflow.
+This this repo documents the Purdue MFET 1603 final project, through the progressive CAD design and assembly of a small internal-combustion engine. The project developed individual components, weekly sub-assemblies, and a fully constrained top-level assembly (TLA) in Siemens NX, using the provided Technical Data Packages (TDPs) and Teamcenter product-data-management workflow.
 
 ![Little Blazer Engine](attachments/LBE-GIF.gif)
 
